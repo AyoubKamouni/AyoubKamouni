@@ -1,16 +1,19 @@
-## Hi there 👋
+<p align="center">
+  <a href="https://github.com/AyoubKamouni"><img width="100%" src="./patrix/header.svg" alt="Patrix · Ayoub Kamouni · Full-stack developer"></a>
+</p>
 
-<!--
-**AyoubKamouni/AyoubKamouni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/AyoubKamouni?tab=repositories"><img width="100%" src="./patrix/projects.svg" alt="Selected projects"></a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://github.com/AyoubKamouni#year-list-container"><img width="100%" src="./patrix/flight.svg" alt="Animated GitHub contribution calendar"></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/AyoubKamouni?tab=overview"><img width="100%" src="./patrix/signal.svg" alt="Public GitHub statistics"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AyoubKamouni"><img width="100%" src="./patrix/contact.svg" alt="AyoubKamouni on GitHub"></a>
+</p>
